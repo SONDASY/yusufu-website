@@ -1,14 +1,16 @@
 
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #0f172a;
-    color: white;
+    background: #080d1a;
+    color: #ffffff;
 }
 
 header {
@@ -16,64 +18,84 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background: #111827;
+    background: #101a2e;
 }
 
 header h2 {
     color: #38bdf8;
+    letter-spacing: 3px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 25px;
+    transition: 0.3s;
 }
 
-#home {
-    min-height: 80vh;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 40px;
-}
-
-#home h1 {
-    font-size: 45px;
+nav a:hover {
     color: #38bdf8;
 }
 
+#home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 40px;
+}
+
+#home h1 {
+    font-size: 50px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
 #home h2 {
-    margin: 15px 0;
+    margin-bottom: 15px;
 }
 
 #home p {
     margin-bottom: 25px;
+    color: #cbd5e1;
 }
 
-#home a {
+#home a,
+#home button {
+    display: inline-block;
     background: #38bdf8;
-    color: #0f172a;
-    padding: 12px 20px;
-    text-decoration: none;
+    color: #080d1a;
+    padding: 13px 22px;
+    border: none;
     border-radius: 8px;
+    text-decoration: none;
+    margin-right: 10px;
+    cursor: pointer;
 }
 
 #home img {
-    width: 250px;
-    height: 250px;
+    width: 280px;
+    height: 280px;
     object-fit: cover;
     border-radius: 50%;
     border: 5px solid #38bdf8;
+    box-shadow: 0 0 30px #38bdf855;
 }
 
 section:not(#home) {
-    padding: 60px 8%;
+    padding: 80px 8%;
     text-align: center;
 }
 
 section h2 {
     color: #38bdf8;
     margin-bottom: 20px;
+}
+
+section p {
+    color: #cbd5e1;
+    line-height: 1.8;
 }
 
 @media (max-width: 600px) {
@@ -89,10 +111,14 @@ section h2 {
     #home {
         flex-direction: column-reverse;
         text-align: center;
-        gap: 30px;
     }
 
     #home h1 {
-        font-size: 32px;
+        font-size: 34px;
+    }
+
+    #home img {
+        width: 220px;
+        height: 220px;
     }
 }
